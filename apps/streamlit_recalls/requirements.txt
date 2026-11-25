@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+databricks-sdk
+databricks-sql-connector
+streamlit>=1.40
